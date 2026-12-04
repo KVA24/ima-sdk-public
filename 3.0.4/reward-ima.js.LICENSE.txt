@@ -1477,6 +1477,8 @@
 
 /*! core-js/modules/es.string.replace.js */
 
+/*! core-js/modules/es.string.small.js */
+
 /*! core-js/modules/es.string.split.js */
 
 /*! core-js/modules/es.string.starts-with.js */
