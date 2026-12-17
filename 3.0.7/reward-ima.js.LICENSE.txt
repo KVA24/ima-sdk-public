@@ -1323,6 +1323,8 @@
 
 /*! ../shared/AdsLogger.js */
 
+/*! ../shared/impressionUrl */
+
 /*! ../welcome/ads/VideoPlayer */
 
 /*! ../welcome/network/api */
@@ -1400,6 +1402,8 @@
 /*! core-js/modules/es.array.map.js */
 
 /*! core-js/modules/es.array.reduce.js */
+
+/*! core-js/modules/es.array.reverse.js */
 
 /*! core-js/modules/es.array.slice.js */
 
@@ -1626,6 +1630,10 @@
 /*!************************************!*\
   !*** ./src/welcome/network/api.js ***!
   \************************************/
+
+/*!*************************************!*\
+  !*** ./src/shared/impressionUrl.js ***!
+  \*************************************/
 
 /*!**************************************!*\
   !*** ./src/welcome/ads/AdsLogger.js ***!
