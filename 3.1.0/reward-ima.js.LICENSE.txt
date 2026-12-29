@@ -1327,6 +1327,8 @@
 
 /*! ../shared/openClickThrough */
 
+/*! ../shared/reportCampaignId */
+
 /*! ../welcome/ads/VideoPlayer */
 
 /*! ../welcome/network/api */
@@ -1432,6 +1434,8 @@
 /*! core-js/modules/es.number.constructor.js */
 
 /*! core-js/modules/es.number.is-finite.js */
+
+/*! core-js/modules/es.number.is-safe-integer.js */
 
 /*! core-js/modules/es.object.assign.js */
 
@@ -1647,6 +1651,10 @@
 
 /*!****************************************!*\
   !*** ./src/shared/openClickThrough.js ***!
+  \****************************************/
+
+/*!****************************************!*\
+  !*** ./src/shared/reportCampaignId.js ***!
   \****************************************/
 
 /*!****************************************!*\
